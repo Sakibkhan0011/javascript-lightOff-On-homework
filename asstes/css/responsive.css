@@ -1,0 +1,36 @@
+@media (min-width: 320px) and (max-width: 600px){
+
+ .room {
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+
+  .room h1 {
+    padding: 0 0 0 100px ;
+}
+
+  #roomlight {
+    width: 370px;
+    height: auto;
+    margin-bottom: 30px;
+  }
+
+  .bar-btn {
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+  }
+
+  #btn-on, #btn-off {
+    width: 80px;
+    height: 50px;
+    font-size: 16px;
+  }
+.bar-btn{
+    padding: 2px 0 0 100px; 
+}
+}

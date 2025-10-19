@@ -1,0 +1,25 @@
+.room{
+    padding: 50px 0 0 280px;
+}
+.room h1{
+   padding: 0 0 0 350px; 
+}
+
+#btn-on{
+    background-color: rgb(11, 165, 50);
+    width: 200px;
+    height: 50px;
+    color: #000;
+    font-weight: 600;
+    
+}
+#btn-off{
+    background-color: rgb(190, 41, 41);
+    width: 200px;
+    height: 50px;
+    font-weight: 600;
+}
+
+.bar-btn{
+    padding: 50px 0 0 350px; 
+}
